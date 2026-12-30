@@ -1,11 +1,18 @@
+<p align="center"><img src="docs/presentation/images/banner-vi.png" alt="HiTechCloud Hosting & Email cho WHMCS: Hosting & Email của HiTechCloud thành sản phẩm WHMCS: đặt đơn, gia hạn, khách tự quản lý"></p>
+
 # HiTechCloud Hosting & Email cho WHMCS
 
-[English](README.md)
+[English](README.md) · **Tiếng Việt**
 
-Module cấp phát WHMCS `hitechcloud_hostingemail`: bán lại dịch vụ **Hosting & Email** của HiTechCloud qua User API
-công khai của my.hitechcloud.vn. Cần addon lõi
-[hitechcloud-whmcs-core](https://github.com/hitechcloudvn/hitechcloud-whmcs-core) (giữ thông tin đăng nhập, HTTP client dùng SDK
-PHP chính thức, nhập sản phẩm và đồng bộ hằng ngày).
+Module cấp phát WHMCS `hitechcloud_hostingemail` dành cho đại lý HiTechCloud. Module bán web hosting, email và relay thư, và gọi User API công khai của [my.hitechcloud.vn](https://my.hitechcloud.vn) để đặt, gia hạn, tạm ngưng và huỷ từng dịch vụ. Cần addon lõi [hitechcloud-whmcs-core](https://github.com/hitechcloudvn/hitechcloud-whmcs-core) để giữ thông tin đăng nhập, nhập sản phẩm và đồng bộ hằng ngày.
+
+**Showcase**: [tính năng, luồng xử lý, thành phần](docs/presentation/SHOWCASE.vi.md) · **Bài giới thiệu**: [PowerPoint](docs/presentation/hitechcloud-whmcs-hosting-email-vi.pptx), [PDF](docs/presentation/hitechcloud-whmcs-hosting-email-vi.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-vi.png" alt="Module WHMCS làm được gì: Đặt đơn khi khách trả tiền; Lọc thư; Đặt lại tài khoản hosting; Gia hạn và nâng cấp; Tạm ngưng rõ ràng; Tab quản trị"></p>
+
+## Cách hoạt động
+
+<p align="center"><img src="docs/presentation/images/flow-vi.png" alt="Khách trả tiền → Module đặt đơn → Trả hoá đơn → Gói đã chạy"></p>
 
 ## Ánh xạ hàm
 
@@ -20,10 +27,6 @@ PHP chính thức, nhập sản phẩm và đồng bộ hằng ngày).
 | TestConnection | `GET /details` bằng token của server |
 | Trang khách | Thông tin dịch vụ từ API (không hiển thị bí mật) và các thao tác bên dưới |
 | Quản trị | Tab dịch vụ: mã upstream (gõ mã để liên kết dịch vụ upstream có sẵn), trạng thái, ngày hết hạn, đơn / hoá đơn, ghi chú. Nút: "Sync from HiTechCloud" và mọi thao tác bên dưới không cần nhập liệu (thao tác cần nhập liệu nằm ở trang khách) |
-
-
-
-
 
 ## Thao tác dịch vụ
 
@@ -72,3 +75,7 @@ install --working-dir=core`, rồi chạy `core/modules/addons/hitechcloud/vendo
 ## Giấy phép
 
 MIT, xem [LICENSE](LICENSE).
+
+## Tài liệu dự án
+
+[Giấy phép](LICENSE) · [Chính sách bảo mật](SECURITY.md) · [Đóng góp](CONTRIBUTING.md) · [Quy tắc ứng xử](CODE_OF_CONDUCT.md) · [Hỗ trợ](SUPPORT.md) · [Nhật ký thay đổi](CHANGELOG.md)
